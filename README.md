@@ -39,3 +39,13 @@ c1.registerCourse(s1);
 
 Faculty f1 = new Faculty(1, "John", "Doe", "Computer Engineering");
 c1.assignInstructor(f1, false);
+```
+
+## Build & Run
+
+Compile and run from the repository root (requires JDK 8+):
+
+```bash
+javac -encoding UTF-8 -d out src/*.java
+java -cp out Test
+```
